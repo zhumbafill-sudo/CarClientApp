@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">CarClientApp</string>
+    <string name="btn_add_customer">Добавить клиента</string>
+    <string name="loading">Загрузка</string>
+    <string name="no_data">Нет данных о клиентах</string>
+    <string name="number">Телефон</string>
+    <string name="email">Email</string>
+    <string name="district">Регион</string>
+    <string name="save">Сохранить</string>
+    <string name="refresh">Обновить</string>
+    <string name="choose_customer">Выберите клиента:\n</string>
+    <string name="create_intent">Оформить заявку\n</string>
+    <string name="cars">Автомобили</string>
+    <string name="intents">Заявки на покупку</string>
+    <string name="logout">Выйти</string>
+</resources>
